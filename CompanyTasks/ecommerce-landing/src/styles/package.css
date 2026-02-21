@@ -1,0 +1,102 @@
+.packagesSection {
+  padding: 120px 80px;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+.packagesSection h2 {
+  font-size: 42px;
+  margin-bottom: 60px;
+}
+
+/* GRID */
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.packageCard {
+  background: #e9edf2;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+.cardHeader {
+  padding: 30px;
+  text-align: left;
+}
+
+.cardHeader h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.cardHeader span {
+  color: #555;
+}
+
+/* PRICE BAR */
+.priceBar {
+  background: #1f57d6;
+  padding: 20px 30px;
+  color: white;
+  text-align: left;
+}
+
+.priceBar h4 {
+  font-size: 28px;
+}
+
+.priceBar span {
+  font-size: 16px;
+  margin-left: 5px;
+}
+
+.priceBar del {
+  font-size: 16px;
+  margin-left: 10px;
+  opacity: 0.7;
+}
+
+/* FEATURES */
+.featureList {
+  list-style: none;
+  padding: 30px;
+  margin: 0;
+  text-align: left;
+  flex-grow: 1;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.featureList li {
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* FOOTER BUTTON */
+.cardFooter {
+  padding: 30px;
+}
+
+.cardFooter button {
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1px solid #2f6df6;
+  background: transparent;
+  color: #2f6df6;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cardFooter button:hover {
+  background: #2f6df6;
+  color: white;
+}

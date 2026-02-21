@@ -1,0 +1,146 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+  box-sizing: border-box;
+}
+
+/* DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1); /* 0.5 = 50% opacity */
+}
+
+/* CONTENT WRAPPER */
+.heroContent {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+    z-index: 2;
+}
+
+/* LEFT */
+.left {
+  width: 55%;
+}
+
+.left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+
+.left span {
+  background: #ffd600;
+  color: black;
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+
+.left ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.left ul li {
+  margin-bottom: 15px;
+  font-size: 18px;
+  position: relative;
+  padding-left: 28px;
+}
+
+.left ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* CTA BUTTONS */
+.ctaButtons {
+  display: flex;
+  gap: 20px;
+}
+
+.phoneBtn,
+.whatsappBtn {
+  background: white;
+  color: #0a2f45;
+  padding: 15px 25px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.whatsappBtn {
+  background: #25d366;
+  color: white;
+}
+
+/* FORM */
+.formBox {
+  width: 420px;
+  background: white;
+  color: black;
+  padding: 35px;
+  border-radius: 20px;
+  border-top: 8px solid #ffd600;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.formBox h3 {
+  text-align: center;
+  font-weight: 500;
+}
+
+.formBox input,
+.formBox select,
+.formBox textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.mobileRow {
+  display: flex;
+  gap: 10px;
+}
+
+.mobileRow select {
+  width: 35%;
+}
+
+.mobileRow input {
+  width: 65%;
+}
+
+.formBox textarea {
+  height: 110px;
+  resize: none;
+}
+
+.submit {
+  background: #2156d6;
+  color: white;
+  padding: 15px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}

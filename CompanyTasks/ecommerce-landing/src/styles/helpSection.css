@@ -1,0 +1,82 @@
+.helpSection {
+  width: 100%;
+  padding: 100px 80px;
+  box-sizing: border-box;
+  background: linear-gradient(
+      rgba(7, 65, 76, 0.95),
+      rgba(7, 65, 76, 0.95)
+    ),
+    url("../assets/help-image.png"); /* optional background */
+  background-size: cover;
+  background-position: center;
+}
+
+.helpContainer {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+}
+
+/* LEFT */
+.helpLeft {
+  width: 45%;
+  color: white;
+}
+
+.smallText {
+  font-size: 18px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.helpLeft h2 {
+  font-size: 44px;
+  margin-bottom: 25px;
+}
+
+.helpLeft h2 span {
+  background: #ffd600;
+  color: black;
+  padding: 6px 15px;
+  border-radius: 4px;
+}
+
+.description {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  opacity: 0.95;
+}
+
+.connectBtn {
+  margin-top: 20px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  background: white;
+  color: #0a2f45;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.connectBtn:hover {
+  background: #ffd600;
+}
+
+/* RIGHT IMAGE */
+.helpRight {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.helpRight img {
+  width: 100%;
+  max-width: 650px;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}

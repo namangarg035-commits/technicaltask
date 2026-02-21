@@ -1,0 +1,121 @@
+.contactSection {
+  padding: 120px 80px;
+  background: #f4f6f8;
+}
+
+.contactWrapper {
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #1f57d6;
+}
+
+/* LEFT SIDE */
+.contactLeft {
+  width: 45%;
+  padding: 60px;
+  background: #1a4fc4;
+  color: white;
+}
+
+.contactLeft h2 {
+  font-size: 34px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.contactLeft p {
+  opacity: 0.9;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.callCard {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 16px;
+  backdrop-filter: blur(5px);
+}
+
+.callCard span {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.callCard h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.callCard small {
+  opacity: 0.8;
+}
+
+/* RIGHT SIDE */
+.contactRight {
+  width: 55%;
+  padding: 60px;
+  background: #2156d6;
+  color: white;
+}
+
+.contactRight h3 {
+  font-size: 26px;
+  margin-bottom: 30px;
+}
+
+/* INPUTS */
+.contactRight input,
+.contactRight select,
+.contactRight textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.25);
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.contactRight input::placeholder,
+.contactRight textarea::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+.contactRight textarea {
+  height: 120px;
+  resize: none;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.row select {
+  width: 20%;
+}
+
+.row input {
+  width: 80%;
+}
+
+/* BUTTON */
+.submitBtn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 40px;
+  border: none;
+  background: white;
+  color: #2156d6;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.submitBtn:hover {
+  background: #f2f2f2;
+}

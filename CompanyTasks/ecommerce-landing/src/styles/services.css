@@ -1,0 +1,123 @@
+.servicesSection {
+  padding: 120px 80px;
+  background: #ffffff;
+}
+
+/* HEADER */
+.servicesHeader {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.servicesHeader h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.servicesHeader span {
+  font-weight: 700;
+}
+
+.servicesHeader p {
+  max-width: 700px;
+  margin: auto;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* SERVICE BLOCK */
+.serviceBlock {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 60px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+  background: #FFF5F4;
+}
+
+.serviceBlock.light {
+  background: #eef1f4;
+}
+
+.serviceLeft {
+  width: 40%;
+}
+
+.serviceLeft h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.serviceLeft ul {
+  list-style: none;
+  padding: 0;
+}
+
+.serviceLeft li {
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.serviceLeft li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #2f6df6;
+}
+
+/* RIGHT */
+.serviceRight {
+  width: 55%;
+}
+
+.serviceRight p {
+  margin-bottom: 20px;
+  color: #444;
+  line-height: 1.7;
+}
+
+.serviceRight h4 {
+  margin-bottom: 15px;
+}
+
+.benefits {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits li {
+  margin-bottom: 12px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.benefits li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #2f6df6;
+}
+
+/* CTA */
+.servicesCTA {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.servicesCTA button {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: 2px solid #2f6df6;
+  background: transparent;
+  color: #2f6df6;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.servicesCTA button:hover {
+  background: #2f6df6;
+  color: white;
+}
